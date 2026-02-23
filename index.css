@@ -1,0 +1,118 @@
+body{
+    font-family: 'Baloo Bhai',cursive;
+    margin: 0px;
+    padding: 0px;
+    /* height: 100%; */
+    /* width: 100%; */
+    background-image: url("backroutnf.jpg");
+    background-size: cover;
+    color: red;
+}
+
+/* logo */
+.left{
+    /* border: 2px solid red; */
+    display: inline-block;
+    position: absolute;
+    left:60px;
+    top: 15px;
+}
+.left img{
+    height: 100px;
+    /* width: 100px; */
+    line-height: 0px;
+    border-radius: 50%;
+    /* filter: invert(100%); */
+}
+.left div{
+    font-size: 20px;
+    text-align: center;
+    color: aqua;
+    line-height: 21px;
+}
+.left div:hover{
+    border: white   ;
+    color: white;
+}
+
+/* Navbar */
+.mid{
+    display: block;
+    width: 49%;
+    margin: 20px auto;
+    /* border: 2px solid red; */
+    padding: 4px 14px;
+    color: white;
+}
+.navbar{
+    display: inline-block;
+}
+.navbar li{
+    display: inline-block;
+    font-size: 25px;
+}
+.mid li a{
+    text-decoration: none;
+    padding: 34px 23px;
+}
+.navbar li a:hover, .navbar li a.active{
+    text-decoration: underline;
+    color: gray;
+}
+
+/* MSG US */
+.right{
+    /* border: 2px solid red; */
+    display: inline-block;
+    position: absolute;
+    right: 25px;
+    top: 40px;
+}
+.btn{
+    font-family: 'Baloo Bhai',cursive;
+    margin: 0px 9px;
+    padding: 4px 14px;
+    color: white;
+    background-color: black;
+    border: 2px solid gray;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+}
+
+/* form */
+.container {
+    margin: 118px 85px;
+    padding: 9px 1px;
+    width: 42%;
+    border-radius: 15px;
+    border: 2px solid blue;
+}
+.from-group input{
+    text-align: center;
+    display: block;
+    width: 424px;
+    padding: 6px;
+    border: 2px solid black;
+    margin: 9px auto;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'Baloo Bhai',cursive;
+}
+
+.from-group input:hover{
+    border-color: aqua
+    /* text-decoration: underline; */
+}
+.container h1{
+    text-align: center;
+}
+.container button{
+    width: 70%;
+    display: block;
+    margin: 20px auto;
+}
